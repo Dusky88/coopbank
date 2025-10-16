@@ -1,0 +1,17 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.env
+newenv/
+*.log
+
+# Django
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+/media/
+*.egg-info/
